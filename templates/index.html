@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking UHC</title>
+    <!-- CSS desde la carpeta static -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Tabla de Clasificación</h1>
+    <table id="ranking-table">
+        <thead>
+    <tr>
+        <th>#</th>
+        <th>Usuario</th>
+        <th>Modalidades</th>
+        <th>Puntos totales</th>
+    </tr>
+</thead>
+        <tbody>
+            <!-- JS llenará esta parte dinámicamente -->
+        </tbody>
+    </table>
+
+    <!-- JS desde la carpeta static -->
+    <script src="{{ url_for('static', filename='skript.js') }}"></script>
+</body>
+</html>
